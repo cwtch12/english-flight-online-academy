@@ -4,31 +4,6 @@ export default function About() {
   return (
     <main className="bg-white">
 
-      {/* Hero */}
-      <section className="bg-slate-900 py-20">
-
-        <div className="max-w-5xl mx-auto px-6 text-center">
-
-          <p className="uppercase tracking-[4px] text-amber-400 font-semibold">
-            Welcome
-          </p>
-
-          <h1 className="text-5xl md:text-6xl font-bold text-white mt-3">
-            English Flight
-          </h1>
-
-          <div className="w-28 h-1 bg-amber-400 mx-auto mt-6 rounded-full"></div>
-
-          <p className="mt-8 text-xl text-white leading-8 max-w-3xl mx-auto">
-            Helping students and professionals become confident English
-            speakers through practical, interactive classes, with the option
-            to join live online.
-          </p>
-
-        </div>
-
-      </section>
-
       {/* Content */}
 
       <section className="max-w-6xl mx-auto px-6 py-20">
