@@ -12,6 +12,7 @@ export default function Courses() {
     {
       title: "Mega Group Classes",
       icon: <FaUsers className="text-3xl text-amber-300" />,
+      desc: "Build confidence through interactive group speaking practice.",
       price: "₹999",
       duration: "2 months",
       detailLabel: "Group size",
@@ -36,11 +37,6 @@ export default function Courses() {
       detailValue: "Up to 5 learners",
     },
     {
-      title: "US Accent Training",
-      icon: <FaMicrophone className="text-3xl text-amber-400" />,
-      desc: "Practice American pronunciation, intonation and rhythm for clearer speech.",
-    },
-    {
       title: "Advanced English",
       icon: <FaBookOpen className="text-3xl text-amber-400" />,
       desc: "Develop advanced speaking, pronunciation and confidence.",
@@ -48,6 +44,11 @@ export default function Courses() {
       duration: "2 months",
       detailLabel: "Group size",
       detailValue: "Up to 3 learners",
+    },
+    {
+      title: "US Accent Training",
+      icon: <FaMicrophone className="text-3xl text-amber-400" />,
+      desc: "Practice American pronunciation, intonation and rhythm for clearer speech.",
     },
     {
       title: "Public Speaking",
@@ -106,7 +107,7 @@ export default function Courses() {
           {courses.map((course) => (
             <article
               key={course.title}
-              className={`rounded-2xl border border-amber-400 p-5 text-center shadow-md transition-transform duration-200 hover:-translate-y-1 ${
+              className={`flex h-full flex-col rounded-2xl border border-amber-400 p-5 text-center shadow-md transition-transform duration-200 hover:-translate-y-1 ${
                 course.premium
                   ? "bg-gradient-to-b from-amber-950 to-neutral-950 shadow-amber-500/20 ring-1 ring-amber-400/60 sm:col-span-2 sm:p-8 lg:col-span-3 xl:col-span-4"
                   : "bg-neutral-950 shadow-amber-500/10"
@@ -169,29 +170,33 @@ export default function Courses() {
                       {course.desc}
                     </p>
                   )}
-                  {course.price && (
-                    <p className="mt-4 text-2xl font-bold text-white">
-                      {course.price}
-                      <span className="ml-1 text-sm font-medium text-amber-100/80">
-                        / month
-                      </span>
-                    </p>
-                  )}
-                  {(course.duration || course.detailValue) && (
-                    <div className="mt-4 border-t border-amber-800/60 pt-3 text-sm">
-                      {course.duration && (
-                        <p className="text-amber-100">
-                          <span className="text-amber-100/60">Duration:</span>{" "}
-                          {course.duration}
+                  {(course.price || course.duration || course.detailValue) && (
+                    <div className="mt-auto w-full pt-4">
+                      {course.price && (
+                        <p className="text-2xl font-bold text-white">
+                          {course.price}
+                          <span className="ml-1 text-sm font-medium text-amber-100/80">
+                            / month
+                          </span>
                         </p>
                       )}
-                      {course.detailValue && (
-                        <p className="mt-1 text-amber-100">
-                          <span className="text-amber-100/60">
-                            {course.detailLabel}:
-                          </span>{" "}
-                          {course.detailValue}
-                        </p>
+                      {(course.duration || course.detailValue) && (
+                        <div className="mt-4 border-t border-amber-800/60 pt-3 text-sm">
+                          {course.duration && (
+                            <p className="text-amber-100">
+                              <span className="text-amber-100/60">Duration:</span>{" "}
+                              {course.duration}
+                            </p>
+                          )}
+                          {course.detailValue && (
+                            <p className="mt-1 text-amber-100">
+                              <span className="text-amber-100/60">
+                                {course.detailLabel}:
+                              </span>{" "}
+                              {course.detailValue}
+                            </p>
+                          )}
+                        </div>
                       )}
                     </div>
                   )}
