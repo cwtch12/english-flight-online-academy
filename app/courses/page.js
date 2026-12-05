@@ -4,7 +4,6 @@ import {
   FaComments,
   FaMicrophone,
   FaUsers,
-  FaAward,
   FaStar,
 } from "react-icons/fa";
 
@@ -22,7 +21,6 @@ export default function Courses() {
       title: "Spoken English for Working Professionals",
       icon: <FaBriefcase className="text-3xl text-amber-400" />,
       desc: "Improve workplace communication, fluency and confidence for professional settings.",
-      featured: true,
       price: "₹4,999",
       duration: "2 months",
       detailLabel: "Group size",
@@ -46,6 +44,10 @@ export default function Courses() {
       title: "Advanced English",
       icon: <FaBookOpen className="text-3xl text-amber-400" />,
       desc: "Develop advanced speaking, pronunciation and confidence.",
+      price: "₹8,000",
+      duration: "2 months",
+      detailLabel: "Group size",
+      detailValue: "Up to 3 learners",
     },
     {
       title: "Public Speaking",
@@ -99,20 +101,12 @@ export default function Courses() {
           {courses.map((course) => (
             <article
               key={course.title}
-              className={`rounded-2xl border p-5 text-center shadow-md transition-transform duration-200 hover:-translate-y-1 ${
+              className={`rounded-2xl border border-amber-400 p-5 text-center shadow-md transition-transform duration-200 hover:-translate-y-1 ${
                 course.premium
-                  ? "border-amber-300 bg-gradient-to-b from-amber-950 to-neutral-950 shadow-amber-500/20 ring-1 ring-amber-400/60"
-                  : course.featured
-                    ? "border-amber-400 bg-neutral-950 shadow-amber-500/10"
-                    : "border-amber-800/60 bg-neutral-950"
+                  ? "bg-gradient-to-b from-amber-950 to-neutral-950 shadow-amber-500/20 ring-1 ring-amber-400/60"
+                  : "bg-neutral-950 shadow-amber-500/10"
               }`}
             >
-              {course.featured && (
-                <span className="mb-3 inline-flex items-center gap-2 rounded-full bg-amber-400 px-3 py-1 text-xs font-bold uppercase tracking-wide text-black">
-                  <FaAward aria-hidden="true" className="text-[10px]" />
-                  Popular Choice
-                </span>
-              )}
               {course.premium && (
                 <span className="mb-3 inline-flex rounded-full border border-amber-300/50 bg-amber-300/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber-200">
                   Premium Private Training
