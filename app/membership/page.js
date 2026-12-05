@@ -35,32 +35,16 @@ export default function MembershipPage() {
   return (
     <main className="min-h-screen bg-gradient-to-br from-stone-950 via-black to-zinc-900 px-4 py-12 text-stone-100 sm:px-6 sm:py-16">
       <div className="mx-auto max-w-5xl">
-        <section className="overflow-hidden rounded-3xl border border-amber-500/40 bg-neutral-950 shadow-2xl shadow-black/60">
-          <header className="border-b border-amber-400/25 bg-gradient-to-r from-black via-zinc-900 to-stone-950 px-6 py-10 text-center sm:px-10 sm:py-14">
-            <p className="text-sm font-bold uppercase tracking-[0.25em] text-amber-400">
-              English Flight
-            </p>
-            <h1 className="mt-3 bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-500 bg-clip-text text-3xl font-black text-transparent sm:text-5xl">
-              Continued Learning Membership
-            </h1>
-            <p className="mx-auto mt-5 max-w-2xl text-lg font-semibold leading-8 text-stone-100 sm:text-xl">
-              Your learning doesn&apos;t have to end when your course does.
-            </p>
-            <p className="mx-auto mt-3 max-w-2xl leading-7 text-stone-300">
-              Continue getting guidance and practice support after completing
-              your course, and keep building confidence in English.
-            </p>
-          </header>
-
+        <section className="overflow-hidden rounded-3xl border border-amber-400 bg-neutral-950 shadow-2xl shadow-black/60">
           <div className="px-6 py-9 sm:px-10 sm:py-12">
-            <h2 className="text-center text-xl font-bold text-amber-300 sm:text-2xl">
-              Your membership benefits
-            </h2>
+            <h1 className="text-center text-3xl font-bold text-amber-300 sm:text-4xl">
+              Membership Benefits
+            </h1>
             <div className="mt-6 grid gap-4 sm:grid-cols-2">
               {benefits.map(({ icon, title, description }) => (
                 <article
                   key={title}
-                  className="rounded-2xl border border-amber-400/30 bg-gradient-to-br from-zinc-800 via-neutral-900 to-stone-900 p-5 shadow-lg shadow-black/30 sm:p-6"
+                  className="rounded-2xl border border-amber-400 bg-gradient-to-br from-zinc-800 via-neutral-900 to-stone-900 p-5 shadow-lg shadow-black/30 sm:p-6"
                 >
                   <h3 className="flex items-center gap-3 text-lg font-bold text-stone-100">
                     <span aria-hidden="true" className="text-2xl">
