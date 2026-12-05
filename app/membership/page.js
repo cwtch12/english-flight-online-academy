@@ -46,8 +46,8 @@ export default function MembershipPage() {
           </p>
         </header>
 
-        <section className="overflow-hidden rounded-3xl border border-amber-400 bg-neutral-950 shadow-2xl shadow-black/60">
-          <div className="px-6 py-9 sm:px-10 sm:py-12">
+        <section>
+          <div className="py-2">
             <div className="mt-6 grid gap-4 sm:grid-cols-2">
               {benefits.map(({ icon, title, description }) => (
                 <article
