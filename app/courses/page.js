@@ -10,28 +10,47 @@ import {
 
 const pricingPlans = [
   {
+    title: "Mega Group Classes",
+    icon: <FaUsers className="text-4xl text-amber-300" />,
+    price: "₹999",
+    duration: "2 months",
+    detailLabel: "Group size",
+    detailValue: "Up to 15 learners",
+    wide: true,
+  },
+  {
+    title: "Premium Course",
+    icon: <FaStar className="text-4xl text-amber-300" />,
+    featured: true,
+    tiers: [
+      { name: "Basic", price: "₹8,000" },
+      { name: "Advanced", price: "₹13,000" },
+    ],
+    duration: "2 months",
+    detailLabel: "Training",
+    detailValue: "Private Training",
+    wide: true,
+  },
+  {
     title: "Spoken English for Working Professionals",
     icon: <FaBriefcase className="text-4xl text-amber-400" />,
     price: "₹4,999",
-    learnerLimit: "Up to 3 learners",
     duration: "2 months",
+    detailLabel: "Group size",
+    detailValue: "Up to 3 learners",
   },
   {
     title: "Spoken English for Children & Students",
     icon: <FaBookOpen className="text-4xl text-amber-400" />,
     price: "₹3,999",
-    learnerLimit: "Up to 5 learners",
     duration: "2 months",
+    detailLabel: "Group size",
+    detailValue: "Up to 5 learners",
   },
 ];
 
 export default function Courses() {
   const courses = [
-    {
-      title: "Premium Course",
-      icon: <FaStar className="text-5xl text-amber-500" />,
-      desc: "1-on-1 only, with personal attention, progress tracking and guidance. Fees vary by course.",
-    },
     {
       title: "Spoken English for Working Professionals",
       icon: <FaBriefcase className="text-5xl text-amber-400" />,
@@ -93,18 +112,46 @@ export default function Courses() {
           {pricingPlans.map((plan) => (
             <article
               key={plan.title}
-              className="rounded-2xl border border-amber-500/50 bg-gradient-to-br from-neutral-900 via-neutral-950 to-black p-8 text-center shadow-lg shadow-amber-950/20 transition-transform duration-200 hover:-translate-y-1"
+              className={`relative rounded-2xl border p-8 text-center transition-transform duration-200 hover:-translate-y-1 ${
+                plan.featured
+                  ? "border-amber-300 bg-gradient-to-br from-amber-900/70 via-neutral-950 to-black shadow-2xl shadow-amber-500/20 ring-2 ring-amber-400/70"
+                  : "border-amber-800/60 bg-gradient-to-br from-neutral-900 via-neutral-950 to-black shadow-lg shadow-amber-950/20"
+              } ${plan.wide ? "md:col-span-2" : ""}`}
             >
+              {plan.featured && (
+                <span className="inline-flex rounded-full border border-amber-300/50 bg-amber-300/10 px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] text-amber-200">
+                  Premium Private Training
+                </span>
+              )}
               <div className="flex justify-center">{plan.icon}</div>
-              <h3 className="mt-4 text-xl font-bold text-amber-200">
+              <h3 className="mt-4 text-xl font-bold text-amber-200 sm:text-2xl">
                 {plan.title}
               </h3>
-              <p className="mt-5 text-4xl font-bold text-white">
-                {plan.price}
-                <span className="ml-2 text-base font-medium text-amber-100/80">
-                  / month
-                </span>
-              </p>
+              {plan.tiers ? (
+                <div className="mt-5 grid grid-cols-2 gap-3">
+                  {plan.tiers.map((tier) => (
+                    <div
+                      key={tier.name}
+                      className="rounded-xl border border-amber-300/30 bg-black/40 p-4"
+                    >
+                      <p className="text-sm font-bold uppercase tracking-wider text-amber-200">
+                        {tier.name}
+                      </p>
+                      <p className="mt-2 text-2xl font-bold text-white">
+                        {tier.price}
+                      </p>
+                      <p className="mt-1 text-xs text-amber-100/70">per month</p>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <p className="mt-5 text-4xl font-bold text-white">
+                  {plan.price}
+                  <span className="ml-2 text-base font-medium text-amber-100/80">
+                    / month
+                  </span>
+                </p>
+              )}
               <div className="mt-6 grid grid-cols-2 gap-4 border-t border-amber-800/60 pt-5">
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wider text-amber-100/60">
@@ -116,10 +163,10 @@ export default function Courses() {
                 </div>
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wider text-amber-100/60">
-                    Group size
+                    {plan.detailLabel}
                   </p>
                   <p className="mt-2 font-semibold text-amber-100">
-                    {plan.learnerLimit}
+                    {plan.detailValue}
                   </p>
                 </div>
               </div>
