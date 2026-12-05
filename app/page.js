@@ -10,7 +10,7 @@ export default function Home() {
       <WhoCanJoin />
 
       <section className="bg-[#090909] px-6 py-16 text-center">
-        <div className="mx-auto max-w-3xl rounded-3xl border border-amber-400/30 bg-[#151515] p-8 shadow-[0_12px_30px_rgba(0,0,0,0.35)] sm:p-10">
+        <div className="mx-auto max-w-3xl rounded-3xl border border-amber-400 bg-[#151515] p-8 shadow-[0_12px_30px_rgba(0,0,0,0.35)] sm:p-10">
           <div className="flex items-center justify-center gap-3 text-sm font-bold uppercase tracking-[0.18em] text-[#e2bd6d]">
             <span className="inline-block h-2.5 w-2.5 rounded-full bg-[#c49a46]" />
             <span>Live updates</span>
@@ -57,7 +57,7 @@ export default function Home() {
             ].map(({ question, answer }) => (
               <details
                 key={question}
-                className="group rounded-2xl border border-amber-400/30 bg-[#1a1a1a] p-5 shadow-sm transition hover:border-amber-300/70 hover:shadow-md"
+                className="group rounded-2xl border border-amber-400 bg-[#1a1a1a] p-5 shadow-sm transition hover:border-amber-300 hover:shadow-md"
               >
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-white marker:hidden">
                   {question}

@@ -60,7 +60,7 @@ export default function WhoCanJoin() {
           {learners.map((item, index) => (
             <div
               key={index}
-              className="rounded-2xl border border-amber-400/30 bg-[#1a1a1a] p-6 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-amber-300/70 hover:shadow-lg md:p-8"
+              className="rounded-2xl border border-amber-400 bg-[#1a1a1a] p-6 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-amber-300 hover:shadow-lg md:p-8"
             >
               <div className="flex justify-center mb-5">
                 {item.icon}

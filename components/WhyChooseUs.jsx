@@ -87,13 +87,13 @@ export default function WhyChooseUs() {
         </p>
         <div className="mx-auto mt-6 h-1 w-24 rounded-full bg-[#c49a46]" />
 
-        <div className="mt-10 rounded-3xl border border-amber-400/30 bg-[#151515] p-6 shadow-[0_12px_30px_rgba(0,0,0,0.35)] sm:p-10">
+        <div className="mt-10 rounded-3xl border border-amber-400 bg-[#151515] p-6 shadow-[0_12px_30px_rgba(0,0,0,0.35)] sm:p-10">
           {groups.map((group, index) => (
             <section
               key={group.title}
               className={
                 index < groups.length - 1
-                  ? "mb-7 border-b border-white/10 pb-7"
+                  ? "mb-7 border-b border-amber-400/40 pb-7"
                   : ""
               }
             >
