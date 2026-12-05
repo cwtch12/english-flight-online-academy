@@ -9,10 +9,10 @@ export default function Home() {
       <WhyChooseUs />
       <WhoCanJoin />
 
-      <section className="bg-white px-6 py-16 text-center">
-        <div className="mx-auto max-w-3xl rounded-3xl border border-sky-100 bg-[#f5fbff] p-8 shadow-[0_12px_30px_rgba(15,91,141,0.08)] sm:p-10">
+      <section className="bg-[#f4f7f9] px-6 py-16 text-center">
+        <div className="mx-auto max-w-3xl rounded-3xl border border-slate-200 bg-white p-8 shadow-[0_12px_30px_rgba(16,47,75,0.07)] sm:p-10">
           <div className="flex items-center justify-center gap-3 text-sm font-bold uppercase tracking-[0.18em] text-[#0f5b8d]">
-            <span className="inline-block h-2.5 w-2.5 rounded-full bg-[#0f5b8d]" />
+            <span className="inline-block h-2.5 w-2.5 rounded-full bg-[#c49a46]" />
             <span>Live updates</span>
           </div>
 
@@ -26,14 +26,14 @@ export default function Home() {
             href="https://wa.me/917588484882?text=Hello,%20I%20am%20interested%20in%20participating%20in%20the%20next%20event."
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 inline-flex rounded-full bg-[#0f5b8d] px-7 py-3 font-semibold text-white transition hover:bg-[#0b466d]"
+            className="mt-6 inline-flex rounded-full bg-[#102f4b] px-7 py-3 font-semibold text-white transition hover:bg-[#0f5b8d]"
           >
             Click here to participate in the next one
           </a>
         </div>
       </section>
 
-      <section className="bg-[#f5fbff] px-6 py-16">
+      <section className="bg-white px-6 py-16">
         <div className="mx-auto max-w-3xl">
           <p className="text-center text-sm font-bold uppercase tracking-[0.18em] text-[#0f5b8d]">
             Quick answers
@@ -57,7 +57,7 @@ export default function Home() {
             ].map(({ question, answer }) => (
               <details
                 key={question}
-                className="group rounded-2xl border border-sky-100 bg-white p-5 shadow-sm transition hover:border-sky-200 hover:shadow-md"
+                className="group rounded-2xl border border-slate-200 bg-[#f8fafb] p-5 shadow-sm transition hover:border-[#0f5b8d]/30 hover:shadow-md"
               >
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-[#102f4b] marker:hidden">
                   {question}

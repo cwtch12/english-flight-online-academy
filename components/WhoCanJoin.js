@@ -36,17 +36,17 @@ export default function WhoCanJoin() {
   ];
 
   return (
-    <section className="bg-[#102f4b] py-16 md:py-20">
+    <section className="bg-white py-16 md:py-20">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
 
         {/* Heading */}
         <div className="text-center mb-12 md:mb-14">
 
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#102f4b]">
             Who Is This Course For?
           </h2>
 
-          <p className="mx-auto mt-5 max-w-3xl text-base leading-7 text-sky-100 sm:text-lg sm:leading-8">
+          <p className="mx-auto mt-5 max-w-3xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
             Our Spoken English classes are designed for learners from every
             background who want to speak English confidently in real-life
             situations, with the option to join live online.
@@ -60,13 +60,13 @@ export default function WhoCanJoin() {
           {learners.map((item, index) => (
             <div
               key={index}
-              className="rounded-2xl border border-sky-100/70 bg-white p-6 text-center shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl md:p-8"
+              className="rounded-2xl border border-slate-200 bg-[#f8fafb] p-6 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#0f5b8d]/30 hover:shadow-lg md:p-8"
             >
               <div className="flex justify-center mb-5">
                 {item.icon}
               </div>
 
-              <h3 className="text-lg md:text-xl font-semibold text-slate-900">
+              <h3 className="text-lg md:text-xl font-semibold text-[#102f4b]">
                 {item.title}
               </h3>
             </div>

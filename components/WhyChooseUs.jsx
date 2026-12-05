@@ -77,27 +77,27 @@ export default function WhyChooseUs() {
   ];
 
   return (
-    <section className="bg-gradient-to-br from-[#071a33] via-[#0f3557] to-[#164f73] py-16 md:py-20">
+    <section className="bg-[#f4f7f9] py-16 md:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 className="text-center text-3xl font-bold text-white md:text-4xl">
+        <h2 className="text-center text-3xl font-bold text-[#102f4b] md:text-4xl">
           💡 Why Choose English Flight?
         </h2>
-        <p className="mt-3 text-center text-base text-sky-100/80 sm:text-lg">
+        <p className="mt-3 text-center text-base text-slate-600 sm:text-lg">
           Practical learning, personal guidance, and flexible options.
         </p>
-        <div className="mx-auto mt-6 h-1 w-24 rounded-full bg-[#f6c343]" />
+        <div className="mx-auto mt-6 h-1 w-24 rounded-full bg-[#c49a46]" />
 
-        <div className="mt-10 rounded-3xl border border-white/15 bg-[#071a33]/30 p-6 shadow-lg sm:p-10">
+        <div className="mt-10 rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_12px_30px_rgba(16,47,75,0.07)] sm:p-10">
           {groups.map((group, index) => (
             <section
               key={group.title}
               className={
                 index < groups.length - 1
-                  ? "mb-7 border-b border-white/15 pb-7"
+                  ? "mb-7 border-b border-slate-200 pb-7"
                   : ""
               }
             >
-              <h3 className="mb-6 text-lg font-bold tracking-[0.08em] text-[#f6c343] sm:text-xl">
+              <h3 className="mb-6 text-lg font-bold tracking-[0.08em] text-[#0f5b8d] sm:text-xl">
                 {group.title}
               </h3>
               <div className="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -110,11 +110,11 @@ export default function WhyChooseUs() {
                       {feature.icon}
                     </span>
                     <div>
-                      <p className="text-lg font-semibold leading-7 text-white sm:text-xl">
+                      <p className="text-lg font-semibold leading-7 text-[#102f4b] sm:text-xl">
                         {feature.title}
                       </p>
                       {feature.description && (
-                        <p className="mt-1 text-base leading-6 text-sky-100/85 sm:text-lg">
+                        <p className="mt-1 text-base leading-6 text-slate-600 sm:text-lg">
                           {feature.description}
                         </p>
                       )}
