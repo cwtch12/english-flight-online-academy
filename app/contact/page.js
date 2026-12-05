@@ -120,10 +120,10 @@ export default function Contact() {
                   </h3>
 
                   <a
-                    href="mailto:nasir.sattar.nasir@gmail.com"
+                    href="mailto:speakandshine@englishflight.online"
                     className="text-gray-600 hover:text-black"
                   >
-                   nasir.sattar.nasir@gmail.com
+                   speakandshine@englishflight.online
                   </a>
 
                 </div>

@@ -63,7 +63,7 @@ export default function Footer() {
               </a>
 
               <a
-                href="mailto:nasir.sattar.nasir@gmail.com"
+                href="mailto:speakandshine@englishflight.online"
                 className="flex items-center gap-4 text-slate-200 transition-colors hover:text-white"
               >
                 <FaEnvelope aria-hidden="true" className="shrink-0 text-[#c49a46]" />
@@ -72,7 +72,7 @@ export default function Footer() {
                     Email
                   </span>
                   <span className="mt-1 block break-all font-medium">
-                    nasir.sattar.nasir@gmail.com
+                    speakandshine@englishflight.online
                   </span>
                 </span>
               </a>
