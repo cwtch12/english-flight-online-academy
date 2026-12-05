@@ -20,6 +20,9 @@ export default function Courses() {
       icon: <FaBriefcase className="text-5xl text-amber-400" />,
       desc: "Improve workplace communication, fluency and confidence for professional settings.",
       featured: true,
+      price: "₹4,999",
+      pricePeriod: "per month",
+      learnerLimit: "Up to 3 learners",
     },
     {
       title: "Spoken English for Children & Students",
@@ -99,6 +102,19 @@ export default function Courses() {
                 {course.desc}
               </p>
 
+              {course.price && (
+                <div className="mt-6 border-t border-amber-800/60 pt-5">
+                  <p className="text-3xl font-bold text-white">
+                    {course.price}
+                    <span className="ml-2 text-sm font-medium text-amber-100/80">
+                      {course.pricePeriod}
+                    </span>
+                  </p>
+                  <p className="mt-2 text-sm font-semibold text-amber-200">
+                    {course.learnerLimit}
+                  </p>
+                </div>
+              )}
             </div>
           ))}
 
