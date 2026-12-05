@@ -9,15 +9,15 @@ export default function Home() {
       <WhyChooseUs />
       <WhoCanJoin />
 
-      <section className="bg-[#f4f7f9] px-6 py-16 text-center">
-        <div className="mx-auto max-w-3xl rounded-3xl border border-slate-200 bg-white p-8 shadow-[0_12px_30px_rgba(16,47,75,0.07)] sm:p-10">
-          <div className="flex items-center justify-center gap-3 text-sm font-bold uppercase tracking-[0.18em] text-[#0f5b8d]">
+      <section className="bg-[#090909] px-6 py-16 text-center">
+        <div className="mx-auto max-w-3xl rounded-3xl border border-amber-400/30 bg-[#151515] p-8 shadow-[0_12px_30px_rgba(0,0,0,0.35)] sm:p-10">
+          <div className="flex items-center justify-center gap-3 text-sm font-bold uppercase tracking-[0.18em] text-[#e2bd6d]">
             <span className="inline-block h-2.5 w-2.5 rounded-full bg-[#c49a46]" />
             <span>Live updates</span>
           </div>
 
           <div className="mt-5 flex min-h-[72px] items-center justify-center">
-            <p className="text-xl font-semibold leading-8 text-[#102f4b] sm:text-2xl">
+            <p className="text-xl font-semibold leading-8 text-white sm:text-2xl">
               Next event coming soon
             </p>
           </div>
@@ -26,19 +26,19 @@ export default function Home() {
             href="https://wa.me/917588484882?text=Hello,%20I%20am%20interested%20in%20participating%20in%20the%20next%20event."
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 inline-flex rounded-full bg-[#102f4b] px-7 py-3 font-semibold text-white transition hover:bg-[#0f5b8d]"
+            className="mt-6 inline-flex rounded-full bg-[#c49a46] px-7 py-3 font-semibold text-black transition hover:bg-[#e2bd6d]"
           >
             Click here to participate in the next one
           </a>
         </div>
       </section>
 
-      <section className="bg-white px-6 py-16">
+      <section className="bg-[#111111] px-6 py-16">
         <div className="mx-auto max-w-3xl">
-          <p className="text-center text-sm font-bold uppercase tracking-[0.18em] text-[#0f5b8d]">
+          <p className="text-center text-sm font-bold uppercase tracking-[0.18em] text-[#e2bd6d]">
             Quick answers
           </p>
-          <h2 className="mt-3 text-center text-3xl font-bold text-[#102f4b] sm:text-4xl">
+          <h2 className="mt-3 text-center text-3xl font-bold text-white sm:text-4xl">
             Frequently asked questions
           </h2>
 
@@ -57,18 +57,18 @@ export default function Home() {
             ].map(({ question, answer }) => (
               <details
                 key={question}
-                className="group rounded-2xl border border-slate-200 bg-[#f8fafb] p-5 shadow-sm transition hover:border-[#0f5b8d]/30 hover:shadow-md"
+                className="group rounded-2xl border border-amber-400/30 bg-[#1a1a1a] p-5 shadow-sm transition hover:border-amber-300/70 hover:shadow-md"
               >
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-[#102f4b] marker:hidden">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-white marker:hidden">
                   {question}
                   <span
                     aria-hidden="true"
-                    className="text-xl text-[#0f5b8d] transition-transform group-open:rotate-45"
+                    className="text-xl text-[#e2bd6d] transition-transform group-open:rotate-45"
                   >
                     +
                   </span>
                 </summary>
-                <p className="mt-4 leading-7 text-slate-600">{answer}</p>
+                <p className="mt-4 leading-7 text-stone-300">{answer}</p>
               </details>
             ))}
           </div>

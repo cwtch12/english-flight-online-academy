@@ -13,12 +13,12 @@ export default function Navbar() {
   const linkClass = (path) =>
     `relative font-semibold transition-all duration-200 ${
       pathname === path
-        ? "text-[#a16207]"
-        : "text-[#102f4b] hover:text-[#a16207]"
+        ? "text-[#e2bd6d]"
+        : "text-stone-100 hover:text-[#e2bd6d]"
     }`;
 
   return (
-    <nav className="sticky top-0 z-50 border-b border-sky-200 bg-[#e0f2fe]/95 shadow-[0_4px_20px_rgba(15,91,141,0.08)] backdrop-blur-md">
+    <nav className="sticky top-0 z-50 border-b border-amber-400/25 bg-black/95 shadow-[0_4px_20px_rgba(0,0,0,0.3)] backdrop-blur-md">
       <div className="max-w-7xl mx-auto px-4 lg:px-6">
         {/* Top Row */}
         <div className="h-auto py-3 flex flex-wrap items-center justify-between gap-4">
@@ -35,7 +35,7 @@ export default function Navbar() {
               className="h-16 w-16 shrink-0 rounded-full object-cover lg:h-20 lg:w-20"
               priority
             />
-            <span className="max-w-48 text-sm font-semibold leading-5 text-[#102f4b] sm:max-w-none sm:text-base">
+            <span className="max-w-48 text-sm font-semibold leading-5 text-stone-100 sm:max-w-none sm:text-base">
               Spoken English &amp; Communication Training
             </span>
           </Link>
@@ -46,7 +46,7 @@ export default function Navbar() {
               <span className="inline-block pb-1">
                 Home
                 {pathname === "/" && (
-                  <span className="mt-1 block h-0.5 rounded-full bg-[#f6c343]"></span>
+                  <span className="mt-1 block h-0.5 rounded-full bg-[#c49a46]"></span>
                 )}
               </span>
             </Link>
@@ -55,7 +55,7 @@ export default function Navbar() {
               <span className="inline-block pb-1">
                 About
                 {pathname === "/about" && (
-                  <span className="mt-1 block h-0.5 rounded-full bg-[#f6c343]"></span>
+                  <span className="mt-1 block h-0.5 rounded-full bg-[#c49a46]"></span>
                 )}
               </span>
             </Link>
@@ -64,7 +64,7 @@ export default function Navbar() {
               <span className="inline-block pb-1">
                 Courses
                 {pathname === "/courses" && (
-                  <span className="mt-1 block h-0.5 rounded-full bg-[#f6c343]"></span>
+                  <span className="mt-1 block h-0.5 rounded-full bg-[#c49a46]"></span>
                 )}
               </span>
             </Link>
@@ -73,7 +73,7 @@ export default function Navbar() {
               <span className="inline-block pb-1">
                 Membership
                 {pathname === "/membership" && (
-                  <span className="mt-1 block h-0.5 rounded-full bg-[#f6c343]"></span>
+                  <span className="mt-1 block h-0.5 rounded-full bg-[#c49a46]"></span>
                 )}
               </span>
             </Link>
@@ -82,7 +82,7 @@ export default function Navbar() {
               <span className="inline-block pb-1">
                 Offers
                 {pathname === "/offers" && (
-                  <span className="mt-1 block h-0.5 rounded-full bg-[#f6c343]"></span>
+                  <span className="mt-1 block h-0.5 rounded-full bg-[#c49a46]"></span>
                 )}
               </span>
             </Link>
@@ -91,7 +91,7 @@ export default function Navbar() {
               <span className="inline-block pb-1">
                 Events
                 {pathname === "/events" && (
-                  <span className="mt-1 block h-0.5 rounded-full bg-[#f6c343]"></span>
+                  <span className="mt-1 block h-0.5 rounded-full bg-[#c49a46]"></span>
                 )}
               </span>
             </Link>
@@ -100,7 +100,7 @@ export default function Navbar() {
               <span className="inline-block pb-1">
                 Contact
                 {pathname === "/contact" && (
-                  <span className="mt-1 block h-0.5 rounded-full bg-[#f6c343]"></span>
+                  <span className="mt-1 block h-0.5 rounded-full bg-[#c49a46]"></span>
                 )}
               </span>
             </Link>
@@ -111,7 +111,7 @@ export default function Navbar() {
           <button
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Toggle navigation menu"
-            className="rounded-md p-2 text-2xl text-[#102f4b] transition hover:bg-[#102f4b]/5 lg:hidden"
+            className="rounded-md p-2 text-2xl text-stone-100 transition hover:bg-white/10 lg:hidden"
           >
             {menuOpen ? <FaTimes /> : <FaBars />}
           </button>
@@ -119,10 +119,10 @@ export default function Navbar() {
 
         {/* Mobile Menu */}
         {menuOpen && (
-          <div className="flex flex-col gap-3 border-t border-sky-200 py-4 lg:hidden">
+          <div className="flex flex-col gap-3 border-t border-amber-400/25 py-4 lg:hidden">
             <Link
               href="/"
-              className={`${linkClass("/")} rounded-md px-2 py-2 hover:bg-[#102f4b]/5`}
+              className={`${linkClass("/")} rounded-md px-2 py-2 hover:bg-white/5`}
               onClick={() => setMenuOpen(false)}
             >
               Home
@@ -130,7 +130,7 @@ export default function Navbar() {
 
             <Link
               href="/about"
-              className={`${linkClass("/about")} rounded-md px-2 py-2 hover:bg-[#102f4b]/5`}
+              className={`${linkClass("/about")} rounded-md px-2 py-2 hover:bg-white/5`}
               onClick={() => setMenuOpen(false)}
             >
               About
@@ -138,7 +138,7 @@ export default function Navbar() {
 
             <Link
               href="/courses"
-              className={`${linkClass("/courses")} rounded-md px-2 py-2 hover:bg-[#102f4b]/5`}
+              className={`${linkClass("/courses")} rounded-md px-2 py-2 hover:bg-white/5`}
               onClick={() => setMenuOpen(false)}
             >
               Courses
@@ -146,7 +146,7 @@ export default function Navbar() {
 
             <Link
               href="/membership"
-              className={`${linkClass("/membership")} rounded-md px-2 py-2 hover:bg-[#102f4b]/5`}
+              className={`${linkClass("/membership")} rounded-md px-2 py-2 hover:bg-white/5`}
               onClick={() => setMenuOpen(false)}
             >
               Membership
@@ -154,7 +154,7 @@ export default function Navbar() {
 
             <Link
               href="/offers"
-              className={`${linkClass("/offers")} rounded-md px-2 py-2 hover:bg-[#102f4b]/5`}
+              className={`${linkClass("/offers")} rounded-md px-2 py-2 hover:bg-white/5`}
               onClick={() => setMenuOpen(false)}
             >
               Offers
@@ -162,7 +162,7 @@ export default function Navbar() {
 
             <Link
               href="/events"
-              className={`${linkClass("/events")} rounded-md px-2 py-2 hover:bg-[#102f4b]/5`}
+              className={`${linkClass("/events")} rounded-md px-2 py-2 hover:bg-white/5`}
               onClick={() => setMenuOpen(false)}
             >
               Events
@@ -170,7 +170,7 @@ export default function Navbar() {
 
             <Link
               href="/contact"
-              className={`${linkClass("/contact")} rounded-md px-2 py-2 hover:bg-[#102f4b]/5`}
+              className={`${linkClass("/contact")} rounded-md px-2 py-2 hover:bg-white/5`}
               onClick={() => setMenuOpen(false)}
             >
               Contact

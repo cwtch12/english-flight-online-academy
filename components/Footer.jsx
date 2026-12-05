@@ -3,11 +3,11 @@ import { FaPhoneAlt, FaWhatsapp, FaEnvelope } from "react-icons/fa";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#102f4b] text-white">
+    <footer className="bg-[#090909] text-white">
       <div className="mx-auto max-w-7xl px-6 py-10 sm:py-12">
         <div className="grid gap-10 md:grid-cols-2 md:gap-16">
           <nav aria-label="Footer navigation">
-            <h3 className="border-b border-white/15 pb-3 text-sm font-semibold uppercase tracking-[0.16em] text-[#e2bd6d]">
+            <h3 className="border-b border-amber-400/20 pb-3 text-sm font-semibold uppercase tracking-[0.16em] text-[#e2bd6d]">
               Quick Links
             </h3>
             <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-4">
@@ -30,7 +30,7 @@ export default function Footer() {
           </nav>
 
           <address className="not-italic">
-            <h3 className="border-b border-white/15 pb-3 text-sm font-semibold uppercase tracking-[0.16em] text-[#e2bd6d]">
+            <h3 className="border-b border-amber-400/20 pb-3 text-sm font-semibold uppercase tracking-[0.16em] text-[#e2bd6d]">
               Get in touch
             </h3>
             <div className="mt-5 space-y-5">
@@ -80,7 +80,7 @@ export default function Footer() {
           </address>
         </div>
 
-        <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/15 pt-6 text-center text-sm text-slate-400 sm:flex-row sm:text-left">
+        <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-amber-400/20 pt-6 text-center text-sm text-slate-400 sm:flex-row sm:text-left">
           <p>© 2026 English Flight. All Rights Reserved.</p>
           <Link
             href="/privacy-policy"
