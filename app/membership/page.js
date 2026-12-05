@@ -9,7 +9,7 @@ const benefits = [
     icon: "🎙️",
     title: "Speaking practice",
     description:
-      "Join short 10–15-minute speaking drills to keep your fluency growing, subject to availability.",
+      "Join 20–30-minute speaking drills to keep your fluency growing, subject to availability.",
   },
   {
     icon: "🌱",
@@ -35,11 +35,19 @@ export default function MembershipPage() {
   return (
     <main className="min-h-screen bg-gradient-to-br from-stone-950 via-black to-zinc-900 px-4 py-12 text-stone-100 sm:px-6 sm:py-16">
       <div className="mx-auto max-w-5xl">
+        <header className="mb-8 text-center">
+          <h1 className="text-3xl font-bold text-amber-300 sm:text-4xl">
+            Membership Benefits
+          </h1>
+          <p className="mx-auto mt-4 max-w-3xl leading-7 text-stone-300">
+            Unlike a course, membership offers continued practice and guidance
+            after your course is complete, helping you keep building confidence
+            in English.
+          </p>
+        </header>
+
         <section className="overflow-hidden rounded-3xl border border-amber-400 bg-neutral-950 shadow-2xl shadow-black/60">
           <div className="px-6 py-9 sm:px-10 sm:py-12">
-            <h1 className="text-center text-3xl font-bold text-amber-300 sm:text-4xl">
-              Membership Benefits
-            </h1>
             <div className="mt-6 grid gap-4 sm:grid-cols-2">
               {benefits.map(({ icon, title, description }) => (
                 <article
