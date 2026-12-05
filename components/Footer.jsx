@@ -4,46 +4,33 @@ import { FaPhoneAlt, FaWhatsapp, FaEnvelope } from "react-icons/fa";
 export default function Footer() {
   return (
     <footer className="bg-[#102f4b] text-white">
-      <div className="mx-auto max-w-7xl px-6 py-14 sm:py-16">
-        <div className="grid gap-12 md:grid-cols-[1.4fr_1fr] md:gap-16">
-          <div>
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#c49a46]">
-              English Flight
-            </p>
-            <h2 className="mt-4 max-w-xl text-3xl font-bold tracking-tight sm:text-4xl">
-              A clear path to confident English
-            </h2>
-            <p className="mt-4 max-w-xl leading-7 text-slate-300">
-              Every lesson builds confidence, every conversation strengthens
-              communication, and every learner moves closer to fluent English.
-            </p>
-
-            <nav aria-label="Footer navigation" className="mt-8">
-              <h3 className="text-sm font-semibold uppercase tracking-[0.16em] text-slate-400">
-                Explore
-              </h3>
-              <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-3">
-                {[
-                  { label: "Courses", href: "/courses" },
-                  { label: "About", href: "/about" },
-                  { label: "Membership", href: "/membership" },
-                  { label: "Offers", href: "/offers" },
-                ].map(({ label, href }) => (
-                  <li key={href}>
-                    <Link
-                      href={href}
-                      className="text-sm font-medium text-slate-200 transition-colors hover:text-[#e2bd6d] focus-visible:text-[#e2bd6d]"
-                    >
-                      {label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-          </div>
+      <div className="mx-auto max-w-7xl px-6 py-10 sm:py-12">
+        <div className="grid gap-10 md:grid-cols-2 md:gap-16">
+          <nav aria-label="Footer navigation">
+            <h3 className="border-b border-white/15 pb-3 text-sm font-semibold uppercase tracking-[0.16em] text-[#e2bd6d]">
+              Quick Links
+            </h3>
+            <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-4">
+              {[
+                { label: "Courses", href: "/courses" },
+                { label: "About", href: "/about" },
+                { label: "Membership", href: "/membership" },
+                { label: "Offers", href: "/offers" },
+              ].map(({ label, href }) => (
+                <li key={href}>
+                  <Link
+                    href={href}
+                    className="text-sm font-medium text-slate-200 transition-colors hover:text-[#e2bd6d] focus-visible:text-[#e2bd6d]"
+                  >
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
 
           <address className="not-italic">
-            <h3 className="text-sm font-semibold uppercase tracking-[0.16em] text-slate-400">
+            <h3 className="border-b border-white/15 pb-3 text-sm font-semibold uppercase tracking-[0.16em] text-[#e2bd6d]">
               Get in touch
             </h3>
             <div className="mt-5 space-y-5">
@@ -93,7 +80,7 @@ export default function Footer() {
           </address>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/15 pt-6 text-center text-sm text-slate-400 sm:flex-row sm:text-left">
+        <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/15 pt-6 text-center text-sm text-slate-400 sm:flex-row sm:text-left">
           <p>© 2026 English Flight. All Rights Reserved.</p>
           <Link
             href="/privacy-policy"
