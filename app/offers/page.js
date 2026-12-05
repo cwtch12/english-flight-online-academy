@@ -3,14 +3,14 @@ import { FaWhatsapp } from "react-icons/fa";
 const courses = [
   {
     name: "Basic English",
-    originalPrice: "₹5,000",
+    originalPrice: "₹4,999",
     price: "₹3,999",
     cardColor:
       "border-amber-500/40 bg-gradient-to-br from-zinc-800 via-neutral-900 to-stone-900",
   },
   {
     name: "Advanced English",
-    originalPrice: "₹10,000",
+    originalPrice: "₹9,999",
     price: "₹7,999",
     cardColor:
       "border-amber-400/60 bg-gradient-to-br from-stone-800 via-neutral-900 to-zinc-900",
