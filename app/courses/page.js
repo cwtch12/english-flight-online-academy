@@ -81,23 +81,6 @@ export default function Courses() {
 
   return (
     <main className="bg-black text-amber-100">
-
-      {/* Hero Section */}
-      <section className="bg-black py-20 text-center">
-
-        <h1 className="text-5xl font-bold text-amber-300">
-          Our Courses
-        </h1>
-
-        <div className="w-24 h-1 bg-amber-400 mx-auto mt-5 rounded-full"></div>
-
-        <p className="mt-6 text-lg text-amber-100 max-w-3xl mx-auto px-6">
-          Explore spoken English, communication skills, and professional
-          development classes. Live online participation is available.
-        </p>
-
-      </section>
-
       <section className="mx-auto max-w-7xl px-6 py-12">
         <h2 className="text-center text-3xl font-bold text-amber-300 sm:text-4xl">
           Course Options &amp; Pricing
