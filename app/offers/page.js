@@ -4,14 +4,14 @@ const courses = [
   {
     name: "Basic English",
     originalPrice: "₹5,000",
-    price: "₹4,000",
+    price: "₹3,999",
     cardColor:
       "border-amber-500/40 bg-gradient-to-br from-zinc-800 via-neutral-900 to-stone-900",
   },
   {
     name: "Advanced English",
     originalPrice: "₹10,000",
-    price: "₹8,000",
+    price: "₹7,999",
     cardColor:
       "border-amber-400/60 bg-gradient-to-br from-stone-800 via-neutral-900 to-zinc-900",
   },
