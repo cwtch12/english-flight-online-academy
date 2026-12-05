@@ -1,75 +1,106 @@
+import Link from "next/link";
 import { FaPhoneAlt, FaWhatsapp, FaEnvelope } from "react-icons/fa";
 
 export default function Footer() {
   return (
-    <footer className="relative w-full overflow-hidden bg-[#102f4b] text-white">
-      <div className="relative mx-auto max-w-full px-4 py-16 sm:px-6 sm:py-20">
-        <div className="rounded-[2rem] border border-sky-100/15 bg-[#0b2740]/90 p-8 shadow-2xl backdrop-blur-xl sm:p-12">
-          <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-start">
-            <div>
-              <span className="inline-flex rounded-full bg-[#f6c343]/15 px-3 py-1 text-sm font-semibold uppercase tracking-[0.24em] text-[#f6c343] shadow-sm shadow-[#f6c343]/10">
-                English Learning
-              </span>
+    <footer className="bg-[#102f4b] text-white">
+      <div className="mx-auto max-w-7xl px-6 py-14 sm:py-16">
+        <div className="grid gap-12 md:grid-cols-[1.4fr_1fr] md:gap-16">
+          <div>
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#c49a46]">
+              English Flight
+            </p>
+            <h2 className="mt-4 max-w-xl text-3xl font-bold tracking-tight sm:text-4xl">
+              A clear path to confident English
+            </h2>
+            <p className="mt-4 max-w-xl leading-7 text-slate-300">
+              Every lesson builds confidence, every conversation strengthens
+              communication, and every learner moves closer to fluent English.
+            </p>
 
-              <h2 className="mt-6 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-                A clear path to confident English
-              </h2>
-
-              <p className="mt-5 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
-                Every lesson builds confidence, every conversation strengthens communication, and every learner moves closer to fluent English.
-              </p>
-            </div>
-
-            <div className="rounded-[1.75rem] border border-sky-100/15 bg-[#123b5c]/70 p-6 shadow-[0_25px_80px_rgba(15,23,42,0.35)] sm:p-8">
-              <div className="space-y-5">
-                <div className="rounded-3xl border border-white/10 bg-[#0b2740]/80 p-5 shadow-inner">
-                  <div className="flex items-center gap-3 text-[#f6c343]">
-                    <FaPhoneAlt className="text-xl" />
-                    <span className="text-sm uppercase tracking-[0.18em] text-sky-100">Call us</span>
-                  </div>
-                  <p className="mt-3 text-lg font-semibold text-white">+91 97020 30454</p>
-                </div>
-
-                <a
-                  href="https://wa.me/917588484882?text=Hello,%20I%20would%20like%20to%20book%20a%20FREE%20Demo%20Class."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="block w-full rounded-3xl border border-white/10 bg-[#0b2740]/80 p-5 shadow-inner transition hover:bg-[#163f5e]"
-                >
-                  <div className="flex flex-col gap-3 text-[#f6c343] sm:flex-row sm:items-center sm:justify-between">
-                    <div className="flex items-center gap-3">
-                      <FaWhatsapp className="text-xl" />
-                      <span className="text-sm uppercase tracking-[0.18em] text-sky-100">WhatsApp</span>
-                    </div>
-                    <span className="text-sm text-slate-400">Tap to message</span>
-                  </div>
-                  <p className="mt-3 break-words text-lg font-semibold text-white">
-                    +91 75884 84882
-                  </p>
-                </a>
-
-
-
-                <div className="rounded-3xl border border-white/10 bg-[#0b2740]/80 p-5 shadow-inner">
-                  <div className="flex items-center gap-3 text-[#f6c343]">
-                    <FaEnvelope className="text-xl" />
-                    <span className="text-sm uppercase tracking-[0.18em] text-sky-100">Email</span>
-                  </div>
-                  <p className="mt-3 text-lg font-semibold text-white">nasir.sattar.nasir@gmail.com</p>
-                </div>
-              </div>
-            </div>
+            <nav aria-label="Footer navigation" className="mt-8">
+              <h3 className="text-sm font-semibold uppercase tracking-[0.16em] text-slate-400">
+                Explore
+              </h3>
+              <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-3">
+                {[
+                  { label: "Courses", href: "/courses" },
+                  { label: "About", href: "/about" },
+                  { label: "Membership", href: "/membership" },
+                  { label: "Offers", href: "/offers" },
+                ].map(({ label, href }) => (
+                  <li key={href}>
+                    <Link
+                      href={href}
+                      className="text-sm font-medium text-slate-200 transition-colors hover:text-[#e2bd6d] focus-visible:text-[#e2bd6d]"
+                    >
+                      {label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           </div>
 
-          <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-center text-sm text-slate-400 sm:mt-12 sm:flex-row sm:text-left">
-            <p>© 2026 English Flight. All Rights Reserved.</p>
-            <a
-              href="/privacy-policy"
-              className="font-semibold text-[#f6c343] underline underline-offset-4 transition-colors hover:text-white focus-visible:text-white"
-            >
-              Privacy Policy
-            </a>
-          </div>
+          <address className="not-italic">
+            <h3 className="text-sm font-semibold uppercase tracking-[0.16em] text-slate-400">
+              Get in touch
+            </h3>
+            <div className="mt-5 space-y-5">
+              <a
+                href="tel:+919702030454"
+                className="flex items-center gap-4 text-slate-200 transition-colors hover:text-white"
+              >
+                <FaPhoneAlt aria-hidden="true" className="shrink-0 text-[#c49a46]" />
+                <span>
+                  <span className="block text-xs uppercase tracking-wider text-slate-400">
+                    Call us
+                  </span>
+                  <span className="mt-1 block font-medium">+91 97020 30454</span>
+                </span>
+              </a>
+
+              <a
+                href="https://wa.me/917588484882?text=Hello,%20I%20would%20like%20to%20book%20a%20FREE%20Demo%20Class."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-4 text-slate-200 transition-colors hover:text-white"
+              >
+                <FaWhatsapp aria-hidden="true" className="shrink-0 text-[#c49a46]" />
+                <span>
+                  <span className="block text-xs uppercase tracking-wider text-slate-400">
+                    WhatsApp
+                  </span>
+                  <span className="mt-1 block font-medium">+91 75884 84882</span>
+                </span>
+              </a>
+
+              <a
+                href="mailto:nasir.sattar.nasir@gmail.com"
+                className="flex items-center gap-4 text-slate-200 transition-colors hover:text-white"
+              >
+                <FaEnvelope aria-hidden="true" className="shrink-0 text-[#c49a46]" />
+                <span>
+                  <span className="block text-xs uppercase tracking-wider text-slate-400">
+                    Email
+                  </span>
+                  <span className="mt-1 block break-all font-medium">
+                    nasir.sattar.nasir@gmail.com
+                  </span>
+                </span>
+              </a>
+            </div>
+          </address>
+        </div>
+
+        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/15 pt-6 text-center text-sm text-slate-400 sm:flex-row sm:text-left">
+          <p>© 2026 English Flight. All Rights Reserved.</p>
+          <Link
+            href="/privacy-policy"
+            className="font-medium text-[#e2bd6d] transition-colors hover:text-white focus-visible:text-white"
+          >
+            Privacy Policy
+          </Link>
         </div>
       </div>
     </footer>
