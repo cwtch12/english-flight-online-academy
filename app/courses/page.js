@@ -23,11 +23,16 @@ export default function Courses() {
       price: "₹4,999",
       pricePeriod: "per month",
       learnerLimit: "Up to 3 learners",
+      courseDuration: "2 months",
     },
     {
       title: "Spoken English for Children & Students",
       icon: <FaBookOpen className="text-5xl text-amber-400" />,
       desc: "Build confidence in everyday conversations, vocabulary and clear speaking.",
+      price: "₹3,999",
+      pricePeriod: "per month",
+      learnerLimit: "Up to 5 learners",
+      courseDuration: "2 months",
     },
     {
       title: "Public Speaking & Presentation Skills",
@@ -112,6 +117,9 @@ export default function Courses() {
                   </p>
                   <p className="mt-2 text-sm font-semibold text-amber-200">
                     {course.learnerLimit}
+                  </p>
+                  <p className="mt-1 text-sm text-amber-100/80">
+                    Course duration: {course.courseDuration}
                   </p>
                 </div>
               )}
