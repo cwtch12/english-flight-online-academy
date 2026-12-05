@@ -12,7 +12,7 @@ export default function Courses() {
     {
       title: "Mega Group Classes",
       icon: <FaUsers className="text-3xl text-amber-300" />,
-      desc: "Build confidence through interactive group speaking practice.",
+      desc: "Build Confidence and Speak English Confidently",
       price: "₹999",
       duration: "2 months",
       detailLabel: "Group size",
