@@ -25,7 +25,7 @@ export default function Courses() {
       price: "₹4,999",
       duration: "2 months",
       detailLabel: "Group size",
-      detailValue: "Up to 3 learners",
+      detailValue: "Up to 4 learners",
     },
     {
       title: "Spoken English for Children & Students",
