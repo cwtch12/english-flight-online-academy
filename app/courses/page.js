@@ -40,7 +40,7 @@ export default function Courses() {
       title: "Advanced English",
       icon: <FaBookOpen className="text-3xl text-amber-400" />,
       desc: "Develop advanced speaking, pronunciation and confidence.",
-      price: "₹7,999",
+      price: "₹9,999",
       duration: "2 months",
       detailLabel: "Group size",
       detailValue: "Up to 3 learners",
