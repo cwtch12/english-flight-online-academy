@@ -10,9 +10,9 @@ import {
 export default function Courses() {
   const courses = [
     {
-      title: "Mega Group Classes",
+      title: "Beginners Plan",
       icon: <FaUsers className="text-3xl text-amber-300" />,
-      desc: "Build Confidence and Speak English Confidently",
+      desc: "Build confidence and speak English confidently with beginner-friendly lessons.",
       price: "₹999",
       duration: "2 months",
       detailLabel: "Group size",
