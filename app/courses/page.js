@@ -12,7 +12,7 @@ export default function Courses() {
     {
       title: "Beginners Plan",
       icon: <FaUsers className="text-3xl text-amber-300" />,
-      desc: "Build confidence and speak English confidently with beginner-friendly lessons.",
+      desc: "English for Beginners",
       price: "₹999",
       duration: "2 months",
       detailLabel: "Group size",
