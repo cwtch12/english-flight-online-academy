@@ -5,6 +5,7 @@ const courses = [
     name: "Basic English",
     originalPrice: "₹4,999",
     price: "₹3,999",
+    duration: "2-month course",
     maxGroupSize: 5,
     cardColor:
       "border-amber-500/40 bg-gradient-to-br from-zinc-800 via-neutral-900 to-stone-900",
@@ -13,6 +14,7 @@ const courses = [
     name: "Advanced English",
     originalPrice: "₹9,999",
     price: "₹7,999",
+    duration: "2-month course",
     maxGroupSize: 3,
     cardColor:
       "border-amber-400/60 bg-gradient-to-br from-stone-800 via-neutral-900 to-zinc-900",
@@ -42,7 +44,7 @@ export default function OffersPage() {
 
           <div className="px-6 py-9 sm:px-10 sm:py-12">
             <div className="grid gap-5 sm:grid-cols-2">
-              {courses.map(({ name, originalPrice, price, maxGroupSize, cardColor }) => (
+              {courses.map(({ name, originalPrice, price, duration, maxGroupSize, cardColor }) => (
                 <article
                   key={name}
                   className={`rounded-2xl border p-6 text-center shadow-lg shadow-black/30 sm:p-8 ${cardColor}`}
@@ -59,6 +61,9 @@ export default function OffersPage() {
                     </p>
                   </div>
                   <p className="mt-2 font-semibold text-stone-400">per month</p>
+                  <p className="mt-1 text-sm font-bold text-amber-300">
+                    {duration}
+                  </p>
                   <p className="mt-3 text-sm font-semibold text-amber-200">
                     (7-day money-back guarantee)
                   </p>
