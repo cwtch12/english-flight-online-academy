@@ -4,9 +4,9 @@ const courses = [
   {
     name: "Basic English",
     originalPrice: "₹4,999",
-    price: "₹3,999",
+    price: "₹2,499",
     duration: "2-month course",
-    maxGroupSize: 5,
+    maxGroupSize: 8,
     cardColor:
       "border-amber-500/40 bg-gradient-to-br from-zinc-800 via-neutral-900 to-stone-900",
   },
@@ -64,11 +64,8 @@ export default function OffersPage() {
                   <p className="mt-1 text-sm font-bold text-amber-300">
                     {duration}
                   </p>
-                  <p className="mt-3 text-sm font-semibold text-amber-200">
-                    (7-day money-back guarantee)
-                  </p>
                   <p className="mt-1 text-sm text-white">
-                    Max group of {maxGroupSize} students (subject to availability)
+                    Up to {maxGroupSize} learners
                   </p>
                 </article>
               ))}
