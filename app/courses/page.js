@@ -70,12 +70,12 @@ export default function Courses() {
       icon: <FaStar className="text-3xl text-amber-300" />,
       premium: true,
       tiers: [
-        { name: "Basic", price: "₹7,999" },
-        { name: "Advanced", price: "₹12,999" },
+        { name: "Basic", price: "₹7,499" },
+        { name: "Advanced", price: "₹12,499" },
       ],
       duration: "2 months",
-      detailLabel: "Training",
-      detailValue: "Private Training",
+      detailLabel: "Group size",
+      detailValue: "Up to 2 learners",
     },
   ];
 
