@@ -10,6 +10,18 @@ import {
 export default function Courses() {
   const courses = [
     {
+      title: "Premium Course",
+      icon: <FaStar className="text-3xl text-amber-300" />,
+      premium: true,
+      tiers: [
+        { name: "Basic", price: "₹7,499" },
+        { name: "Advanced", price: "₹12,499" },
+      ],
+      duration: "2 months",
+      detailLabel: "Group size",
+      detailValue: "Up to 2 learners",
+    },
+    {
       title: "Beginners Plan",
       icon: <FaUsers className="text-3xl text-amber-300" />,
       desc: "English for Beginners",
@@ -64,18 +76,6 @@ export default function Courses() {
       title: "Soft Skills",
       icon: <FaUsers className="text-3xl text-amber-400" />,
       desc: "Strengthen interpersonal skills, confidence and workplace etiquette.",
-    },
-    {
-      title: "Premium Course",
-      icon: <FaStar className="text-3xl text-amber-300" />,
-      premium: true,
-      tiers: [
-        { name: "Basic", price: "₹7,499" },
-        { name: "Advanced", price: "₹12,499" },
-      ],
-      duration: "2 months",
-      detailLabel: "Group size",
-      detailValue: "Up to 2 learners",
     },
   ];
 
