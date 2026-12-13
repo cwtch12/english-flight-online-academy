@@ -4,9 +4,9 @@ const courses = [
   {
     name: "Basic English",
     originalPrice: "₹4,999",
-    price: "₹2,499",
+    price: "₹3,999",
     duration: "2-month course",
-    maxGroupSize: 8,
+    maxGroupSize: 4,
     cardColor:
       "border-amber-500/40 bg-gradient-to-br from-zinc-800 via-neutral-900 to-stone-900",
   },
